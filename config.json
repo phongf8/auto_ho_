@@ -1,0 +1,56 @@
+{
+    "SOFTWARE_NAME": "HỆ THỐNG XUẤT HỒ SƠ TỰ ĐỘNG PRO",
+    "BRAND_NAME": "CÔNG TY TNHH NGỌC HÂN",
+    "PROJECTS": {
+      "HS THẨM TRA": "data-ho-so-tham-tra",
+      "HS THI CÔNG": "data-ho-so-thi-cong",
+      "HS TVGS": "data-ho-so-tvgs",
+      "HS TVTK": "data-ho-so-tvtk",
+      "HS QL dự án": "data-ho-so-qlda",
+      "HS HD Kinh Te": "data-hdkt"
+    },
+    "FIELDS_CONFIG": {
+      "GROUP_HOP_DONG": [
+        ["{{so-hd}}", "Số hợp đồng (B1)", "B1"],
+        ["{{so-plhd}}","Số PLHĐ (B2)","b2"],
+        ["{{ngay-nhan-thau}}", "Ngày nhận thầu (B3)", "B3"],
+        ["{{ngay-thuong-thao}}", "Ngày Thương thảo (B4)", "B4"],
+        ["{{ngay-hd}}", "Ngày hợp đồng (B5)", "B5"],
+        ["{{thu-ngay-hd}}", "Thứ Ngày hợp đồng (B6)", "B6"],
+        ["{{so-nvks}}","Số NVKS (B7)","B7"],
+        ["{{ngay-nvks}}","Ngày NVKS (B8)","B8"],
+        ["{{so-pdda}}","Số Phê duyệt dự án (B35)","B35"],
+        ["{{ngay-pdda}}","Ngày Phê duyệt dự án (B36)","B36"],
+        ["{{so-khlcnt}}", "Số KHLCNT (B9)", "B9"],
+        ["{{ngay-khlcnt}}", "Ngày KHLCNT (B10)", "B10"],
+        ["{{so-kqcdt}}", "Số KQCDT (B11)", "B11"],
+        ["{{ngay-kqcdt}}", "Ngày KQCDT (B12)", "B12"],
+        ["{{ten-goi-thau}}", "Tên gói thầu (B13)", "B13"],
+        ["{{gia-goi-thau}}", "Giá gói thầu (B14)", "B14"],
+        ["{{nguon-von}}", "Nguồn vốn (B15)", "B15"],
+        ["{{gia-tri-hop-dong}}", "Giá trị hợp đồng (B31)", "B31"],
+        ["{{gia-tien-bang-chu}}", "Giá tiền bằng chữ (B32)", "B32"],
+        ["{{gia-tri-plhd}}","Giá Trị Phụ Lục Hợp Dồng (B33)", "B33"],
+        ["{{gia-plhd-bang-chu}}","Giá PLHD bằng chữ (B34)", "B34"]
+      ],
+      "GROUP_CDT": [
+        ["{{chu-dau-tu}}", "Chủ đầu tư (B16)", "B16"],
+        ["{{male-cdt}}", "Giới tính cdt (B17)", "B17"], 
+        ["{{dai-dien-cdt}}", "Đại diện CĐT (B18)", "B18"],
+        ["{{chuc-vu-cdt}}", "Chức vụ CĐT (B19)", "B19"],
+        ["{{sdt-cdt}}", "SĐT CĐT (B20)", "B20"],
+        ["{{stk-cdt}}", "STK CĐT (B21)", "B21"],
+        ["{{mst-cdt}}", "MST CĐT (B22)", "B22"]
+      ],
+      "GROUP_NHA_THAU": [
+        ["{{nha-thau}}", "Nhà thầu (B23)", "B23"],
+        ["{{male-nha-thau}}", "Giới tính nhà thầu (B24)", "B24"],      
+        ["{{dai-dien-nha-thau}}", "Đại diện nhà thầu (B25)", "B25"],
+        ["{{dia-chi-nha-thau}}", "Địa chỉ nhà thầu (B26)", "B26"],
+        ["{{chuc-vu-nha-thau}}", "Chức vụ nhà thầu (B27)", "B27"],
+        ["{{sdt-nha-thau}}", "SĐT nhà thầu (B28)", "B28"],
+        ["{{stk-nha-thau}}", "STK nhà thầu (B29)", "B29"],
+        ["{{mst-nha-thau}}", "MST nhà thầu (B30)", "B30"]
+      ]
+    }
+  }
